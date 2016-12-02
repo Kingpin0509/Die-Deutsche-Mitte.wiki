@@ -1,10 +1,16 @@
+Inoffizielle Android App der Deutschen Mitte
+
+Deutsche Mitte (inoffiziel)
+West Weedtze Development - Michael Humann
+
 Inhaltlich Verantwortlicher ist
-
 Michael Humann
-Schachtstr. 26
+Schachtstr.26
 29323 Wietze
+Germany / Niedersachsen
 
-E-Mail: Kingpin0509[at]live.de
+E-Mail: Kingpin0509[at]gmail.com
+http://westweedtzerecords.biz/
 
 Allgemeiner Haftungshinweis:
 Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.
