@@ -1,3 +1,11 @@
+Inhaltlich Verantwortlicher ist
+
+Michael Humann
+Schachtstr. 26
+29323 Wietze
+
+E-Mail: Kingpin0509[at]live.de
+
 Allgemeiner Haftungshinweis:
 Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.
 1. Haftungsbeschränkung
